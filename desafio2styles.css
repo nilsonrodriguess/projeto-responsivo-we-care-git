@@ -1,0 +1,148 @@
+* {
+    font-family: "Montserrat", sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+    margin: 29px 50px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-links {
+    font-weight: 600;
+    font-size: 24px;
+    color: #989D9C;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.botton-log {
+    width: 130px;
+    height: 41px;
+    border-radius: 21px;
+    background-color: #665AE1;
+    font-weight: 600;
+    font-size: 24px;
+    color: #FFFFFF;
+    cursor: pointer;
+    border: none;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 60px;
+    padding-left: 80px;
+    padding-right: 40px;
+    min-height: calc(100vh - 120px);
+}
+
+.image-ilus {
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+h1 {
+    color: #515151;
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 1.1;
+}
+
+h2 {
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 1.1;
+    color: #515151;
+
+}
+
+p {
+    font-weight: 400;
+    max-width: 515px;
+    font-size: 24px;
+    line-height: 1.4;
+    margin: 25px 0 40px 0;
+    color: #515151;
+}
+
+.explore-btn {
+    width: 239px;
+    height: 64px;
+    border-radius: 21px;
+    cursor: pointer;
+    background-color: #ADFF00;
+    font-weight: 700;
+    font-size: 28px;
+    color: #000000;
+    border: none;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    
+}
+
+
+@media screen and (max-width: 900px) {
+
+    header {
+        display: none;
+    }
+
+    main {
+         flex-direction: column;
+        justify-content: center; /* Centraliza verticalmente no celular */
+        align-items: center;     /* Centraliza horizontalmente */
+        min-height: 100vh;       /* Faz o main ocupar 100% da altura da tela */
+        padding: 20px;
+        gap: 25px;
+    }
+
+    .image-ilus {
+        max-width: 300px;
+        margin: 0 auto;
+
+    }
+
+    section {
+        align-items: center;
+        text-align: center;
+        width: 100%;
+    }
+
+    h1 {
+
+        font-size: 48px;
+        line-height: 1.1;
+
+    }
+
+    h2 {
+        font-size: 28px;
+
+    }
+
+    p {
+        display: none;
+    }
+
+    button {
+        margin: 20px 0 0 0;
+        width: 200px;
+        height: 55px;
+        font-size: 22px;
+    }
+
+
+}
