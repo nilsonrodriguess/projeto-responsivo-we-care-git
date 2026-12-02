@@ -102,9 +102,9 @@ p {
 
     main {
          flex-direction: column;
-        justify-content: center; /* Centraliza verticalmente no celular */
-        align-items: center;     /* Centraliza horizontalmente */
-        min-height: 100vh;       /* Faz o main ocupar 100% da altura da tela */
+        justify-content: center; 
+        align-items: center;    
+        min-height: 100vh;      
         padding: 20px;
         gap: 25px;
     }
